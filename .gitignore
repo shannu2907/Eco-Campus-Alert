@@ -1,0 +1,20 @@
+# Expo
+EcoCampusAlert/node_modules/
+EcoCampusAlert/.expo/
+EcoCampusAlert/dist/
+
+# Java
+optimizer/target/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
